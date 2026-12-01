@@ -45,7 +45,7 @@ I focus on connecting large language models to real systems through the Model Co
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-_No recent public activity was found._
+- Nov 28, 2026: pushed 1 commit to [ndollem/loaf-lens](https://github.com/ndollem/loaf-lens).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
